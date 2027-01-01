@@ -18,10 +18,10 @@ public class AlwaysSprintClient implements ClientModInitializer {
 
 
         togglekey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-                "Always Sprint Mod",
-                InputConstants.Type.KEYSYM,
-                -1,
-                KeyMapping.Category.MOVEMENT
+            "Always Sprint Mod",
+            InputConstants.Type.KEYBOARD,
+            InputConstants.UNKNOWN.getValue(),
+            KeyMapping.Category.MOVEMENT
         ));
 
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
